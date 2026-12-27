@@ -50,13 +50,13 @@ const Footer = () => {
             <div className="footer-col-title">Categories</div>
             <div className="footer-links">
               {[
-                'Raspberry Pi',
-                'Arduino',
-                'ESP32 / IoT',
-                'Sensors',
-                'Displays',
-                'Power Modules',
-              ].map(c => <Link key={c} to="/products">{c}</Link>)}
+                ['Single-Board Computers', '/products?cat=Single-Board%20Computers'],
+                ['Arduino & Dev Boards', '/products?cat=Arduino%20%26%20Dev%20Boards'],
+                ['IoT & Wi-Fi Modules', '/products?cat=IoT%20%26%20Wi-Fi%20Modules'],
+                ['Sensors & Detectors', '/products?cat=Sensors%20%26%20Detectors'],
+                ['Displays & Indicators', '/products?cat=Displays%20%26%20Indicators'],
+                ['Motors & Drivers', '/products?cat=Motors%20%26%20Drivers'],
+              ].map(([label, to]) => <Link key={label} to={to}>{label}</Link>)}
             </div>
           </div>
 
@@ -109,7 +109,11 @@ const Footer = () => {
       <div className="footer-bottom">
         <div className="container d-flex flex-wrap justify-content-between align-items-center gap-2">
           <p>© {new Date().getFullYear()} Electronic Hub (Est. 2021). All rights reserved.</p>
-          <p>Design & Development by Satyam Shukla</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', fontSize: '0.75rem', color: 'var(--footer-text)' }}>
+            <span style={{ background: 'rgba(255,255,255,.08)', padding: '3px 10px', borderRadius: 20 }}>🔒 Secure UPI & COD</span>
+            <span style={{ background: 'rgba(255,255,255,.08)', padding: '3px 10px', borderRadius: 20 }}>🚚 Pan-India Shipping</span>
+            <span style={{ background: 'rgba(255,255,255,.08)', padding: '3px 10px', borderRadius: 20 }}>🧾 GST Invoice</span>
+          </div>
         </div>
       </div>
     </footer>

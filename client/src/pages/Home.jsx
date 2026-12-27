@@ -147,6 +147,7 @@ const Home = () => {
         productId: product._id,
       })
       showToast(`✓ ${product.name} — ${res.data.msg || 'Added to cart!'}`)
+      window.dispatchEvent(new Event('eh-cart-updated'))
     } catch (err) {
       showToast('Could not add item to cart. Please try again.')
     } finally {

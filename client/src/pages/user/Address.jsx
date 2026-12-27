@@ -147,6 +147,7 @@ const Address = () => {
       })
 
       if (res.data.msg === 'Order placed successfully') {
+        window.dispatchEvent(new Event('eh-cart-updated'))
         window.alert('🎉 Order placed successfully! Thank you for shopping with us.')
         navigate('/user/dashboard')
       } else {

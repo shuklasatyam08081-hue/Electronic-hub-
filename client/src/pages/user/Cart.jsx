@@ -39,6 +39,7 @@ const Cart = () => {
         } else {
           await fetchCart()
         }
+        window.dispatchEvent(new Event('eh-cart-updated'))
       }
     } catch (err) { console.error(err) }
     finally { setUpdating(null) }
@@ -58,6 +59,7 @@ const Cart = () => {
         } else {
           await fetchCart()
         }
+        window.dispatchEvent(new Event('eh-cart-updated'))
       }
     } catch (err) { console.error(err) }
     finally { setUpdating(null) }
@@ -69,6 +71,7 @@ const Cart = () => {
     try {
       await axios.delete(`/api/cart/${cartId}`)
       setItems(prev => prev.filter(item => item._id !== cartId))
+      window.dispatchEvent(new Event('eh-cart-updated'))
     } catch (err) { console.error(err) }
     finally { setUpdating(null) }
   }
