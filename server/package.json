@@ -1,20 +1,20 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "This project is related to the Softpro Innovation",
+  "description": "This project is related to Electronic Hub",
   "keywords": [
     "server"
   ],
-  "homepage": "https://github.com/piyush20042025/Softpro-Innavation#readme",
+  "homepage": "https://github.com/shuklasatyam08081-hue/Electronic-hub-#readme",
   "bugs": {
-    "url": "https://github.com/piyush20042025/Softpro-Innavation/issues"
+    "url": "https://github.com/shuklasatyam08081-hue/Electronic-hub-/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/piyush20042025/Softpro-Innavation.git"
+    "url": "git+https://github.com/shuklasatyam08081-hue/Electronic-hub-.git"
   },
   "license": "ISC",
-  "author": "piyush pal",
+  "author": "Satyam Shukla",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
